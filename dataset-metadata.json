@@ -1,0 +1,254 @@
+{
+  "title": "Top10Gap YouTube SERP Opportunities 2026",
+  "id": "top10gap/top10gap-youtube-serp-opportunities-2026",
+  "subtitle": "320 buyer-intent YouTube keywords scored by live Top-10 staleness",
+  "description": "Keyword-level audit of 320 commercial YouTube searches and 3,200 Top-10 videos across 7 niches. Each row includes the Hijack Score, tier, age, stale counts, views, and the canonical top10gap.com audit URL. Snapshot refreshed 2026-12-26T19:59:40.948Z. Source: https://top10gap.com and https://top10gap.com/api/mcp.",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "keywords": [
+    "youtube",
+    "seo",
+    "serp",
+    "marketing",
+    "ecommerce"
+  ],
+  "resources": [
+    {
+      "path": "top10gap_opportunities_2026.csv",
+      "description": "One row per audited buyer-intent keyword.",
+      "schema": {
+        "fields": [
+          {
+            "name": "keyword",
+            "description": "Audited buyer-intent YouTube search query",
+            "type": "string"
+          },
+          {
+            "name": "slug",
+            "description": "URL slug on top10gap.com",
+            "type": "string"
+          },
+          {
+            "name": "niche",
+            "description": "One of 7 commercial niches",
+            "type": "string"
+          },
+          {
+            "name": "hijack_score",
+            "description": "0-100 Hijack Score; higher means a more vulnerable Top 10",
+            "type": "integer"
+          },
+          {
+            "name": "tier",
+            "description": "Wide open (75-100), Hijackable (55-74), Contested (35-54), or Defended (0-34)",
+            "type": "string"
+          },
+          {
+            "name": "commercial_intent",
+            "description": "Commercial buyer-intent component of the Hijack Score",
+            "type": "integer"
+          },
+          {
+            "name": "avg_top5_age_months",
+            "description": "Average estimated age in months of the Top 5 videos",
+            "type": "number"
+          },
+          {
+            "name": "avg_top10_age_months",
+            "description": "Average estimated age in months of the Top 10 videos",
+            "type": "number"
+          },
+          {
+            "name": "stale_18_count",
+            "description": "Top-10 videos estimated at 18+ months old",
+            "type": "integer"
+          },
+          {
+            "name": "stale_24_count",
+            "description": "Top-10 videos estimated at 24+ months old",
+            "type": "integer"
+          },
+          {
+            "name": "outdated_year_count",
+            "description": "Top-10 titles with an outdated year tag",
+            "type": "integer"
+          },
+          {
+            "name": "weak_authority_count",
+            "description": "Top-10 videos flagged as weak-authority slots by the methodology",
+            "type": "integer"
+          },
+          {
+            "name": "median_top10_views",
+            "description": "Median view count across the Top 10",
+            "type": "integer"
+          },
+          {
+            "name": "avg_top10_views",
+            "description": "Average view count across the Top 10",
+            "type": "number"
+          },
+          {
+            "name": "rank1_title",
+            "description": "Title of the #1 organic video",
+            "type": "string"
+          },
+          {
+            "name": "rank1_channel",
+            "description": "Channel of the #1 organic video",
+            "type": "string"
+          },
+          {
+            "name": "rank1_published_text",
+            "description": "YouTube published-age text for the #1 video",
+            "type": "string"
+          },
+          {
+            "name": "rank1_age_months",
+            "description": "Estimated age in months of the #1 video",
+            "type": "number"
+          },
+          {
+            "name": "rank1_views",
+            "description": "View count of the #1 video",
+            "type": "integer"
+          },
+          {
+            "name": "rank1_weak_authority",
+            "description": "Whether the #1 video is flagged as a weak-authority slot",
+            "type": "boolean"
+          },
+          {
+            "name": "rank1_url",
+            "description": "YouTube URL of the #1 video",
+            "type": "string"
+          },
+          {
+            "name": "scanned_at_utc",
+            "description": "UTC timestamp of that keyword's scan",
+            "type": "string"
+          },
+          {
+            "name": "opportunity_url",
+            "description": "Canonical Top10Gap audit page",
+            "type": "string"
+          },
+          {
+            "name": "niche_url",
+            "description": "Canonical Top10Gap niche page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ],
+  "datasetLastRefreshedUtc": "2026-12-26T19:59:40.948Z",
+  "overall": {
+    "keywords": 320,
+    "top10Videos": 3200,
+    "niches": 7,
+    "rank1Stale12Plus": 169,
+    "rank1Stale12PlusShare": 0.528,
+    "rank1Stale24Plus": 70,
+    "rank1Stale24PlusShare": 0.219,
+    "serpsWithOutdatedYearTag": 163,
+    "serpsWithOutdatedYearTagShare": 0.509,
+    "top10VideosUnder25000Views": 2283,
+    "top10VideosUnder25000ViewsShare": 0.713,
+    "top10VideosFlaggedWeakAuthority": 2036,
+    "medianHijackScore": 37,
+    "meanHijackScore": 36.8,
+    "keywordsScore40Plus": 134,
+    "keywordsScore55Plus": 19,
+    "topHijackScore": 68
+  },
+  "niches": [
+    {
+      "niche": "Ecommerce & Shopify",
+      "nicheUrl": "https://top10gap.com/niches/ecommerce-shopify",
+      "keywordCount": 45,
+      "avgHijackScore": 45,
+      "rank1Stale12Plus": 29,
+      "rank1Stale12PlusShare": 0.644,
+      "hijackableCount": 9,
+      "easiestKeyword": "best 3PL for Shopify",
+      "easiestScore": 68,
+      "easiestUrl": "https://top10gap.com/opportunities/best-3pl-for-shopify"
+    },
+    {
+      "niche": "Creator & Marketing",
+      "nicheUrl": "https://top10gap.com/niches/creator-marketing",
+      "keywordCount": 46,
+      "avgHijackScore": 37.5,
+      "rank1Stale12Plus": 31,
+      "rank1Stale12PlusShare": 0.674,
+      "hijackableCount": 4,
+      "easiestKeyword": "best royalty free music for YouTube",
+      "easiestScore": 61,
+      "easiestUrl": "https://top10gap.com/opportunities/best-royalty-free-music-for-youtube"
+    },
+    {
+      "niche": "Crypto & Trading",
+      "nicheUrl": "https://top10gap.com/niches/crypto-trading",
+      "keywordCount": 46,
+      "avgHijackScore": 37.4,
+      "rank1Stale12Plus": 18,
+      "rank1Stale12PlusShare": 0.391,
+      "hijackableCount": 3,
+      "easiestKeyword": "best crypto launchpad",
+      "easiestScore": 56,
+      "easiestUrl": "https://top10gap.com/opportunities/best-crypto-launchpad"
+    },
+    {
+      "niche": "Dev & Automation",
+      "nicheUrl": "https://top10gap.com/niches/dev-automation",
+      "keywordCount": 46,
+      "avgHijackScore": 35.7,
+      "rank1Stale12Plus": 30,
+      "rank1Stale12PlusShare": 0.652,
+      "hijackableCount": 2,
+      "easiestKeyword": "best error tracking tools",
+      "easiestScore": 64,
+      "easiestUrl": "https://top10gap.com/opportunities/best-error-tracking-tools"
+    },
+    {
+      "niche": "AI & SaaS",
+      "nicheUrl": "https://top10gap.com/niches/ai-saas",
+      "keywordCount": 46,
+      "avgHijackScore": 35.5,
+      "rank1Stale12Plus": 26,
+      "rank1Stale12PlusShare": 0.565,
+      "hijackableCount": 0,
+      "easiestKeyword": "Freshdesk vs Zendesk",
+      "easiestScore": 51,
+      "easiestUrl": "https://top10gap.com/opportunities/freshdesk-vs-zendesk"
+    },
+    {
+      "niche": "Finance & Prop Firms",
+      "nicheUrl": "https://top10gap.com/niches/finance-prop-firms",
+      "keywordCount": 46,
+      "avgHijackScore": 35,
+      "rank1Stale12Plus": 20,
+      "rank1Stale12PlusShare": 0.435,
+      "hijackableCount": 1,
+      "easiestKeyword": "Crypto Fund Trader review",
+      "easiestScore": 60,
+      "easiestUrl": "https://top10gap.com/opportunities/crypto-fund-trader-review"
+    },
+    {
+      "niche": "Cybersecurity & VPNs",
+      "nicheUrl": "https://top10gap.com/niches/cybersecurity-vpn",
+      "keywordCount": 45,
+      "avgHijackScore": 31.9,
+      "rank1Stale12Plus": 15,
+      "rank1Stale12PlusShare": 0.333,
+      "hijackableCount": 0,
+      "easiestKeyword": "PIA vs NordVPN",
+      "easiestScore": 53,
+      "easiestUrl": "https://top10gap.com/opportunities/pia-vs-nordvpn"
+    }
+  ]
+}
