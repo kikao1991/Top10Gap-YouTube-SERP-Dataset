@@ -27,6 +27,9 @@ Machine-readable summary: [`data/top10gap-summary.json`](data/top10gap-summary.j
 - **Free YouTube Title Freshness Grader:** [top10gap.com/tools/youtube-title-freshness-grader](https://top10gap.com/tools/youtube-title-freshness-grader)
 - **Free YouTube Keyword Difficulty Checker:** [top10gap.com/tools/youtube-keyword-difficulty-checker](https://top10gap.com/tools/youtube-keyword-difficulty-checker)
 - **2026 Tool Comparisons (vidIQ, TubeBuddy, Ahrefs, Semrush, 1of10, Viewstats):** [top10gap.com/compare](https://top10gap.com/compare)
+- [YouTube SERP Decay & Hijack Score Checker](https://top10gap.com/tools/youtube-serp-decay-checker) — Instant 320-keyword SERP lookup + manual custom SERP decay scorer
+- [Top10Gap 2026 YouTube SEO Guides](https://top10gap.com/guides) — Data-backed playbooks for Top-10 ranking, affiliate keywords, 9-tool comparisons, and high-RPM faceless niches
+- [Free JSON API & Keyless MCP Docs](https://top10gap.com/api-docs) — Connect Cursor, Claude Desktop, Python, or curl with zero API keys
 
 ## Live MCP Server
 
