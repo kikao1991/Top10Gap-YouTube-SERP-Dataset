@@ -1,15 +1,16 @@
 # Top10Gap YouTube SERP Staleness Dataset & MCP Server (2026)
 
-Live empirical audit of **151** commercial, buyer-intent YouTube keywords and **1,510** Top-10 organic videos across **7** high-RPM niches. This repository publishes a machine-readable summary of Top10Gap's **State of Stale YouTube SERPs (2026)** dataset, plus documentation for the public read-only MCP server.
+Live empirical audit of **320** commercial, buyer-intent YouTube keywords and **3,200** Top-10 organic videos across **7** high-RPM niches. This repository publishes Top10Gap's **State of Stale YouTube SERPs (2026)** dataset (CSV & JSON) plus documentation for the public read-only MCP server.
 
-Dataset last refreshed (UTC): `2026-12-25T07:25:21.954Z`  
+Dataset last refreshed (UTC): `2026-12-26T19:59:40.948Z`  
 Source: `youtube-public-search`  
-Machine-readable summary: [`data/top10gap-summary.json`](data/top10gap-summary.json)
+Live report: https://top10gap.com/reports/stale-youtube-serps-2026
 
 ## Canonical links
 
 | Resource | URL |
 | --- | --- |
+| Homepage | https://top10gap.com |
 | Canonical report | https://top10gap.com/reports/stale-youtube-serps-2026 |
 | Markdown report | https://top10gap.com/reports/stale-youtube-serps-2026.md |
 | Methodology | https://top10gap.com/methodology |
@@ -59,29 +60,29 @@ Send JSON-RPC 2.0 `POST` requests (`initialize`, `tools/list`, `tools/call`) to 
 
 ## Key Findings
 
-Figures below are computed from the live JSON API snapshot in [`data/top10gap-summary.json`](data/top10gap-summary.json) and verified against the canonical 2026 report.
+Figures below match the live 320-keyword dataset in this repository and the canonical [2026 Stale YouTube SERPs Report](https://top10gap.com/reports/stale-youtube-serps-2026).
 
-- Across **151** commercial YouTube keywords (**1,510** live Top-10 videos), **48.3%** of #1-ranking videos are 12+ months old and **24.5%** are 24+ months old.
-- **51%** of audited buyer-intent SERPs (**77** of 151) still contain at least one outdated year tag (2021–2025) in the Top 10. **7.6%** of all Top-10 titles carry an outdated year tag.
-- **63.8%** of Top-10 ranking videos (**964** of 1,510) hold their spot with fewer than 25,000 total views.
-- Ecommerce & Shopify is the most vulnerable niche (avg Hijack Score **43.4/100**, avg Top-5 age **1.3 yr**). Cybersecurity & VPNs is the most competitive (avg **29/100**).
-- The single easiest buyer-intent keyword to hijack right now is [best Shopify app for abandoned cart](https://top10gap.com/opportunities/best-shopify-app-for-abandoned-cart) (**60/100** in Ecommerce & Shopify), where the average Top-5 video is **2.5 yr** old.
-- The median Hijack Score across all 151 keywords is **36/100** (mean **35.7/100**), with **60** keywords scoring 40+ and **9** keywords scoring 55+.
+- Across **320** commercial YouTube keywords (**3,200** live Top-10 videos), **52.8%** of #1-ranking videos are 12+ months old and **21.9%** are 24+ months old.
+- **50.9%** of audited buyer-intent SERPs (**163** of 320) still contain at least one outdated year tag (2021–2025) in the Top 10, representing **8.1%** of all Top-10 titles (**7.9%** specifically tagged 2023–2025).
+- **71.2%** of Top-10 ranking videos (**2,277** of 3,200) hold their spot with fewer than 25,000 total views.
+- Ecommerce & Shopify is the most vulnerable niche (avg Hijack Score **45/100**, avg Top-5 age **1.3 yr**). Cybersecurity & VPNs is the most competitive (avg **31.9/100**).
+- The easiest buyer-intent keywords to hijack right now are [best shipping software for ecommerce](https://top10gap.com/opportunities/best-shipping-software-for-ecommerce) (**68/100**, avg Top-5 age **2.5 yr**) and [best 3PL for Shopify](https://top10gap.com/opportunities/best-3pl-for-shopify) (**68/100**, avg Top-5 age **3.1 yr**).
+- The median Hijack Score across all 320 keywords is **37/100** (mean **36.8/100**), with **41.9%** (**134** keywords) scoring 40+ and **5.9%** (**19** keywords) scoring 55+.
 
 | Metric | Value |
 | --- | --- |
-| Keywords analyzed | 151 |
-| Top-10 videos analyzed | 1,510 |
+| Keywords analyzed | 320 |
+| Top-10 videos analyzed | 3,200 |
 | Niches | 7 |
-| #1 video stale (12+ months) | 48.3% |
-| #1 video stale (24+ months) | 24.5% |
-| SERPs with outdated year tags | 51% (77 of 151) |
-| Top-10 titles with outdated year tags | 7.6% |
-| Top-10 videos under 25k views | 63.8% (964 of 1,510) |
-| Median Hijack Score | 36/100 |
-| Mean Hijack Score | 35.7/100 |
-| Keywords scoring 40+ | 60 |
-| Keywords scoring 55+ | 9 |
+| #1 video stale (12+ months) | 52.8% |
+| #1 video stale (24+ months) | 21.9% |
+| SERPs with outdated year tags | 50.9% (163 of 320) |
+| Top-10 titles with outdated year tags | 8.1% (7.9% tagged 2023–2025) |
+| Top-10 videos under 25k views | 71.2% (2,277 of 3,200) |
+| Median Hijack Score | 37/100 |
+| Mean Hijack Score | 36.8/100 |
+| Keywords scoring 40+ | 134 (41.9%) |
+| Keywords scoring 55+ | 19 (5.9%) |
 
 ## Niche Breakdown
 
@@ -89,45 +90,35 @@ Niches ranked by average Hijack Score. Higher scores indicate older Top-5 result
 
 | Niche | Keywords | Avg Score | Avg Top-5 Age | #1 Stale (12m+) | Outdated Titles | Easiest Keyword |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 20 | 43.4/100 | 1.3 yr | 60% | 7% | [best Shopify app for abandoned cart](https://top10gap.com/opportunities/best-shopify-app-for-abandoned-cart) (60/100) |
-| [Crypto & Trading](https://top10gap.com/niches/crypto-trading) | 23 | 38.2/100 | 1.1 yr | 34.8% | 10.9% | [best crypto tax software](https://top10gap.com/opportunities/best-crypto-tax-software) (59/100) |
-| [AI & SaaS](https://top10gap.com/niches/ai-saas) | 21 | 35.1/100 | 10 mo | 57.1% | 7.1% | [Zapier alternatives](https://top10gap.com/opportunities/zapier-alternatives) (50/100) |
-| [Dev & Automation](https://top10gap.com/niches/dev-automation) | 22 | 35/100 | 1.3 yr | 68.2% | 7.7% | [best API testing tools](https://top10gap.com/opportunities/best-api-testing-tools) (55/100) |
-| [Creator & Marketing](https://top10gap.com/niches/creator-marketing) | 21 | 34.8/100 | 1.4 yr | 57.1% | 8.1% | [ConvertKit vs Mailchimp](https://top10gap.com/opportunities/convertkit-vs-mailchimp) (59/100) |
-| [Finance & Prop Firms](https://top10gap.com/niches/finance-prop-firms) | 26 | 34.1/100 | 12 mo | 26.9% | 6.9% | [Crypto Fund Trader review](https://top10gap.com/opportunities/crypto-fund-trader-review) (60/100) |
-| [Cybersecurity & VPNs](https://top10gap.com/niches/cybersecurity-vpn) | 18 | 29/100 | 12 mo | 38.9% | 5% | [best hardware security key](https://top10gap.com/opportunities/best-hardware-security-key) (45/100) |
+| [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 45 | 45/100 | 1.3 yr | 64.4% | 9.6% | [best shipping software for ecommerce](https://top10gap.com/opportunities/best-shipping-software-for-ecommerce) (68/100) |
+| [Creator & Marketing](https://top10gap.com/niches/creator-marketing) | 46 | 37.5/100 | 1.2 yr | 67.4% | 9.1% | [best royalty free music for YouTube](https://top10gap.com/opportunities/best-royalty-free-music-for-youtube) (61/100) |
+| [Crypto & Trading](https://top10gap.com/niches/crypto-trading) | 46 | 37.4/100 | 1 yr | 39.1% | 9.3% | [best crypto launchpad](https://top10gap.com/opportunities/best-crypto-launchpad) (56/100) |
+| [Dev & Automation](https://top10gap.com/niches/dev-automation) | 46 | 35.7/100 | 1.1 yr | 65.2% | 8.7% | [best error tracking tools](https://top10gap.com/opportunities/best-error-tracking-tools) (64/100) |
+| [AI & SaaS](https://top10gap.com/niches/ai-saas) | 46 | 35.5/100 | 11 mo | 56.5% | 6.7% | [Zapier alternatives](https://top10gap.com/opportunities/zapier-alternatives) (51/100) |
+| [Finance & Prop Firms](https://top10gap.com/niches/finance-prop-firms) | 46 | 35/100 | 12 mo | 43.5% | 6.7% | [Crypto Fund Trader review](https://top10gap.com/opportunities/crypto-fund-trader-review) (60/100) |
+| [Cybersecurity & VPNs](https://top10gap.com/niches/cybersecurity-vpn) | 45 | 31.9/100 | 11 mo | 33.3% | 6.7% | [PIA vs NordVPN](https://top10gap.com/opportunities/pia-vs-nordvpn) (53/100) |
 
-## Top 25 Easiest Buyer-Intent Keywords
+## Top 15 Easiest Buyer-Intent Keywords to Hijack
 
 Highest-scoring commercial keywords in the live directory, sorted by Hijack Score descending.
 
-| # | Keyword | Niche | Hijack Score | Tier | #1 Video Age | #1 Views | Avg Top-5 Age | Median Top-10 Views |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [best Shopify app for abandoned cart](https://top10gap.com/opportunities/best-shopify-app-for-abandoned-cart) | Ecommerce & Shopify | 60/100 | Hijackable | 3 years ago | 414 | 30 mo | 1,584 |
-| 2 | [Crypto Fund Trader review](https://top10gap.com/opportunities/crypto-fund-trader-review) | Finance & Prop Firms | 60/100 | Hijackable | 7 months ago | 9,364 | 16.2 mo | 1,872 |
-| 3 | [best crypto tax software](https://top10gap.com/opportunities/best-crypto-tax-software) | Crypto & Trading | 59/100 | Hijackable | 3 years ago | 25,113 | 19.6 mo | 2,885 |
-| 4 | [ConvertKit vs Mailchimp](https://top10gap.com/opportunities/convertkit-vs-mailchimp) | Creator & Marketing | 59/100 | Hijackable | 7 months ago | 278 | 26 mo | 851 |
-| 5 | [best crypto launchpad](https://top10gap.com/opportunities/best-crypto-launchpad) | Crypto & Trading | 56/100 | Hijackable | 1 year ago | 3,581 | 17.2 mo | 2,451 |
-| 6 | [best email marketing for Shopify](https://top10gap.com/opportunities/best-email-marketing-for-shopify) | Ecommerce & Shopify | 56/100 | Hijackable | 2 years ago | 3,652 | 21 mo | 3,318 |
-| 7 | [best Shopify dropshipping app](https://top10gap.com/opportunities/best-shopify-dropshipping-app) | Ecommerce & Shopify | 56/100 | Hijackable | 3 years ago | 1,060 | 22.8 mo | 25,723 |
-| 8 | [best Shopify review app](https://top10gap.com/opportunities/best-shopify-review-app) | Ecommerce & Shopify | 56/100 | Hijackable | 2 years ago | 46,789 | 19.2 mo | 4,962 |
-| 9 | [best API testing tools](https://top10gap.com/opportunities/best-api-testing-tools) | Dev & Automation | 55/100 | Hijackable | 2 years ago | 12,222 | 21.6 mo | 27,214 |
-| 10 | [Sentry vs Datadog](https://top10gap.com/opportunities/sentry-vs-datadog) | Dev & Automation | 54/100 | Contested | 1 year ago | 2,282 | 17 mo | 1,731 |
-| 11 | [Audacity Capital review](https://top10gap.com/opportunities/audacity-capital-review) | Finance & Prop Firms | 53/100 | Contested | 10 months ago | 4,423 | 16.8 mo | 2,392 |
-| 12 | [Lark Funding review](https://top10gap.com/opportunities/lark-funding-review) | Finance & Prop Firms | 53/100 | Contested | 2 years ago | 3,939 | 14.8 mo | 2,101 |
-| 13 | [Keycloak vs Okta](https://top10gap.com/opportunities/keycloak-vs-okta) | Dev & Automation | 52/100 | Contested | 1 year ago | 1,004 | 26.5 mo | 1,331 |
-| 14 | [City Traders Imperium review](https://top10gap.com/opportunities/city-traders-imperium-review) | Finance & Prop Firms | 51/100 | Contested | 2 years ago | 2,755 | 16.8 mo | 1,566 |
-| 15 | [Playwright vs Cypress](https://top10gap.com/opportunities/playwright-vs-cypress) | Dev & Automation | 51/100 | Contested | 1 year ago | 9,620 | 19.4 mo | 5,453 |
-| 16 | [Zapier alternatives](https://top10gap.com/opportunities/zapier-alternatives) | AI & SaaS | 50/100 | Contested | 7 months ago | 94,248 | 11.4 mo | 2,703 |
-| 17 | [best stock screener](https://top10gap.com/opportunities/best-stock-screener) | Finance & Prop Firms | 49/100 | Contested | 3 years ago | 37,753 | 30 mo | 37,551 |
-| 18 | [Gorgias vs Zendesk](https://top10gap.com/opportunities/gorgias-vs-zendesk) | Ecommerce & Shopify | 49/100 | Contested | 3 years ago | 18,390 | 16 mo | 32 |
-| 19 | [Salesforce vs HubSpot](https://top10gap.com/opportunities/salesforce-vs-hubspot) | AI & SaaS | 49/100 | Contested | 2 years ago | 9,679 | 15.2 mo | 722 |
-| 20 | [best crypto portfolio tracker](https://top10gap.com/opportunities/best-crypto-portfolio-tracker) | Crypto & Trading | 48/100 | Contested | 3 years ago | 87,305 | 19 mo | 6,595 |
-| 21 | [best lighting for YouTube](https://top10gap.com/opportunities/best-lighting-for-youtube) | Creator & Marketing | 48/100 | Contested | 2 years ago | 603,713 | 40.8 mo | 531,307 |
-| 22 | [CoinLedger vs Koinly](https://top10gap.com/opportunities/coinledger-vs-koinly) | Crypto & Trading | 48/100 | Contested | 11 months ago | 939 | 11.4 mo | 734 |
-| 23 | [best inventory management software](https://top10gap.com/opportunities/best-inventory-management-software) | Ecommerce & Shopify | 47/100 | Contested | 1 year ago | 10,234 | 16.8 mo | 15,519 |
-| 24 | [best Solana wallet](https://top10gap.com/opportunities/best-solana-wallet) | Crypto & Trading | 47/100 | Contested | 1 year ago | 488 | 16 mo | 6,567 |
-| 25 | [Datadog alternatives](https://top10gap.com/opportunities/datadog-alternatives) | Dev & Automation | 47/100 | Contested | 3 years ago | 3,459 | 17.3 mo | 596 |
+| # | Keyword | Niche | Hijack Score | Tier | #1 Video Age | #1 Views | Avg Top-5 Age |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [best shipping software for ecommerce](https://top10gap.com/opportunities/best-shipping-software-for-ecommerce) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 68/100 | Hijackable | 2 yr | 2.3K | 2.5 yr |
+| 2 | [best 3PL for Shopify](https://top10gap.com/opportunities/best-3pl-for-shopify) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 68/100 | Hijackable | 4 yr | 7K | 3.1 yr |
+| 3 | [best error tracking tools](https://top10gap.com/opportunities/best-error-tracking-tools) | [Dev & Automation](https://top10gap.com/niches/dev-automation) | 64/100 | Hijackable | 1 yr | 211 | 2.2 yr |
+| 4 | [Zendrop vs CJdropshipping](https://top10gap.com/opportunities/zendrop-vs-cjdropshipping) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 64/100 | Hijackable | 3 yr | 11K | 1.8 yr |
+| 5 | [best royalty free music for YouTube](https://top10gap.com/opportunities/best-royalty-free-music-for-youtube) | [Creator & Marketing](https://top10gap.com/niches/creator-marketing) | 61/100 | Hijackable | 3 yr | 984K | 3.4 yr |
+| 6 | [Crypto Fund Trader review](https://top10gap.com/opportunities/crypto-fund-trader-review) | [Finance & Prop Firms](https://top10gap.com/niches/finance-prop-firms) | 60/100 | Hijackable | 7 mo | 9.4K | 1.3 yr |
+| 7 | [best Shopify app for abandoned cart](https://top10gap.com/opportunities/best-shopify-app-for-abandoned-cart) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 60/100 | Hijackable | 3 yr | 414 | 2.5 yr |
+| 8 | [Buffer vs Hootsuite](https://top10gap.com/opportunities/buffer-vs-hootsuite) | [Creator & Marketing](https://top10gap.com/niches/creator-marketing) | 60/100 | Hijackable | 2 yr | 862 | 1.7 yr |
+| 9 | [ConvertKit vs Mailchimp](https://top10gap.com/opportunities/convertkit-vs-mailchimp) | [Creator & Marketing](https://top10gap.com/niches/creator-marketing) | 59/100 | Hijackable | 7 mo | 278 | 2.2 yr |
+| 10 | [Northbeam vs Triple Whale](https://top10gap.com/opportunities/northbeam-vs-triple-whale) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 58/100 | Hijackable | 4 yr | 3K | 2.2 yr |
+| 11 | [Shopify Plus pricing](https://top10gap.com/opportunities/shopify-plus-pricing) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 57/100 | Hijackable | 6 yr | 1.5K | 3.4 yr |
+| 12 | [best crypto launchpad](https://top10gap.com/opportunities/best-crypto-launchpad) | [Crypto & Trading](https://top10gap.com/niches/crypto-trading) | 56/100 | Hijackable | 1 yr | 3.6K | 1.4 yr |
+| 13 | [best email marketing for Shopify](https://top10gap.com/opportunities/best-email-marketing-for-shopify) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 56/100 | Hijackable | 2 yr | 3.7K | 1.8 yr |
+| 14 | [best Shopify review app](https://top10gap.com/opportunities/best-shopify-review-app) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 56/100 | Hijackable | 2 yr | 47K | 1.6 yr |
+| 15 | [best Shopify dropshipping app](https://top10gap.com/opportunities/best-shopify-dropshipping-app) | [Ecommerce & Shopify](https://top10gap.com/niches/ecommerce-shopify) | 56/100 | Hijackable | 3 yr | 1.1K | 1.9 yr |
 
 ## Methodology
 
@@ -137,7 +128,7 @@ Every keyword is scored from **0 to 100** using live organic YouTube Top-10 sear
 | --- | --- | --- |
 | Staleness | 35 | Top-5 and Top-10 videos aged 18+ and 24+ months |
 | Outdated year tags | 20 | 4 pts per Top-5 title containing a past year (2021–2025) |
-| Weak authority slots | 25 | Low view velocity for age (&lt;5K views, &lt;15K at 6m+, &lt;800/mo at 12m+, or &lt;20% of SERP median at 3m+) |
+| Weak authority slots | 25 | Low view velocity for age (<5K views, <15K at 6m+, <800/mo at 12m+, or <20% of SERP median at 3m+) |
 | Commercial buyer intent | 20 | Base 5 pts + 5 pts per buyer-intent modifier (`best`, `vs`, `review`, `pricing`, `alternatives`, `tutorial`) |
 
 **Score tiers**
@@ -167,24 +158,24 @@ curl -sS "https://top10gap.com/api/opportunities?niche=ecommerce-shopify&minScor
 ```
 
 ```bash
-curl -sS "https://top10gap.com/api/opportunities/best-shopify-app-for-abandoned-cart"
+curl -sS "https://top10gap.com/api/opportunities/best-shipping-software-for-ecommerce"
 ```
 
 ## Citation
 
 Plain citation:
 
-> Top10Gap. (2026). *State of Stale YouTube SERPs (2026): Live Analysis of 151 Buyer-Intent Keywords*. https://top10gap.com/reports/stale-youtube-serps-2026
+> Top10Gap. (2026). *State of Stale YouTube SERPs (2026): Live Analysis of 320 Buyer-Intent Keywords*. https://top10gap.com/reports/stale-youtube-serps-2026
 
 BibTeX:
 
 ```bibtex
 @misc{top10gap2026stale,
-  title        = {State of Stale YouTube SERPs (2026): Live Analysis of 151 Buyer-Intent Keywords},
+  title        = {State of Stale YouTube SERPs (2026): Live Analysis of 320 Buyer-Intent Keywords},
   author       = {{Top10Gap}},
   year         = {2026},
   howpublished = {\url{https://top10gap.com/reports/stale-youtube-serps-2026}},
-  note         = {Dataset last refreshed 2026-12-25T07:25:21.954Z. Live JSON: https://top10gap.com/api/opportunities}
+  note         = {Dataset last refreshed 2026-12-26T19:59:40.948Z. Live JSON: https://top10gap.com/api/opportunities}
 }
 ```
 
@@ -196,4 +187,6 @@ This summary is published for research, citation, and MCP/agent discovery. Credi
 - Canonical report: https://top10gap.com/reports/stale-youtube-serps-2026
 - Methodology: https://top10gap.com/methodology
 
-The live dataset remains available from Top10Gap's public JSON API and MCP server. Figures in this repository reflect the snapshot timestamped `2026-12-25T07:25:21.954Z`.
+License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), the same license as the [Kaggle dataset](https://www.kaggle.com/datasets/top10gap/top10gap-2026-youtube-buyer-keywords-serp-320). See [`LICENSE`](LICENSE).
+
+The live dataset remains available from Top10Gap's public JSON API and MCP server. Figures in this repository reflect the snapshot timestamped `2026-12-26T19:59:40.948Z`.
