@@ -18,6 +18,16 @@ Machine-readable summary: [`data/top10gap-summary.json`](data/top10gap-summary.j
 | Live MCP Server | https://top10gap.com/api/mcp |
 | llms.txt | https://top10gap.com/llms.txt |
 
+## Interactive Tools & Runnable Notebook
+
+- **Runnable Python EDA Notebook (Kaggle):** [2026 YouTube Buyer-Keyword SERP Analysis](https://www.kaggle.com/code/top10gap/2026-youtube-buyer-keyword-serp-analysis)
+- **Canonical Dataset & Live Directory:** [top10gap.com/dataset](https://top10gap.com/dataset)
+- **Free YouTube Buyer-Keyword Generator:** [top10gap.com/tools/youtube-buyer-keyword-generator](https://top10gap.com/tools/youtube-buyer-keyword-generator)
+- **Free YouTube Affiliate Revenue Calculator:** [top10gap.com/tools/youtube-affiliate-revenue-calculator](https://top10gap.com/tools/youtube-affiliate-revenue-calculator)
+- **Free YouTube Title Freshness Grader:** [top10gap.com/tools/youtube-title-freshness-grader](https://top10gap.com/tools/youtube-title-freshness-grader)
+- **Free YouTube Keyword Difficulty Checker:** [top10gap.com/tools/youtube-keyword-difficulty-checker](https://top10gap.com/tools/youtube-keyword-difficulty-checker)
+- **2026 Tool Comparisons (vidIQ, TubeBuddy, Ahrefs, Semrush, 1of10, Viewstats):** [top10gap.com/compare](https://top10gap.com/compare)
+
 ## Live MCP Server
 
 Top10Gap exposes a public, read-only Model Context Protocol server so agents and MCP directories can query the live YouTube SERP dataset.
